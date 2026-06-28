@@ -1,27 +1,27 @@
-<!doctype html>
-<html lang="es">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Klawer Kids</title>
-<link rel="manifest" href="manifest.json">
+<!doctype html><html lang="es"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Klawer Kids v0.2</title>
 <link rel="stylesheet" href="style.css">
-</head>
-<body>
-<div id="app">
+</head><body>
+<div id="menu" class="screen">
 <h1>Klawer Kids</h1>
-<div id="klawer">👦⚽</div>
-<button id="play">Jugar</button>
+<div class="klawer">👦⚽</div>
+<button id="playBtn">Jugar</button>
+</div>
 
-<div id="game" class="hidden">
-<h2>🐱 Dale el pescado al gato</h2>
-<p>Toca el pescado.</p>
-<div id="fish">🐟</div>
+<div id="worlds" class="screen hidden">
+<h2>Elige un mundo</h2>
+<div class="world" id="cats">🐱 Mundo Gatos</div>
+<div class="world locked">🐶</div>
+<div class="world locked">🐟</div>
+</div>
+
+<div id="catworld" class="screen hidden">
+<div class="scene">
 <div id="cat">🐱</div>
-<p>⭐ Estrellas: <span id="stars">0</span></p>
-<p id="msg"></p>
+<div id="fish" draggable="true">🐟</div>
+<div id="star" class="hidden">⭐</div>
 </div>
 </div>
 <script src="app.js"></script>
-</body>
-</html>
+</body></html>

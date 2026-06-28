@@ -1,8 +1,1 @@
-{
-"name":"Klawer Kids",
-"short_name":"Klawer",
-"display":"standalone",
-"start_url":"./",
-"background_color":"#dff8f5",
-"theme_color":"#8be39b"
-}
+{"name":"Klawer Kids","short_name":"Klawer","display":"standalone","start_url":"./"}

@@ -1,26 +1,11 @@
-body{
-margin:0;
-font-family:Arial,sans-serif;
-background:#dff8f5;
-display:flex;
-justify-content:center;
-align-items:center;
-height:100vh;
-}
-#app{
-background:#fff;
-padding:20px;
-border-radius:20px;
-text-align:center;
-width:320px;
-box-shadow:0 5px 15px rgba(0,0,0,.15);
-}
-button{
-font-size:24px;
-padding:12px 24px;
-border:none;
-border-radius:12px;
-background:#8be39b;
-}
+body{margin:0;font-family:Arial;background:#dff8f5;text-align:center}
+.screen{padding:20px}
 .hidden{display:none}
-#fish,#cat{font-size:72px;margin:20px;cursor:pointer;}
+button{font-size:24px;padding:14px 28px;border-radius:16px;border:none;background:#90e6a5}
+.world{margin:18px auto;padding:18px;width:240px;background:#fff;border-radius:18px;font-size:28px}
+.locked{opacity:.35}
+.scene{position:relative;height:70vh;background:#eefcf8;border-radius:20px}
+#cat{position:absolute;right:25px;bottom:40px;font-size:120px}
+#fish{position:absolute;left:30px;top:50%;font-size:80px;touch-action:none;cursor:grab}
+#star{position:absolute;left:50%;top:20%;font-size:72px;transform:translateX(-50%);animation:pop .8s infinite alternate}
+@keyframes pop{from{transform:translateX(-50%) scale(1)}to{transform:translateX(-50%) scale(1.25)}}
