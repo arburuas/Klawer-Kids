@@ -1,0 +1,26 @@
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:#dff8f5;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+#app{
+background:#fff;
+padding:20px;
+border-radius:20px;
+text-align:center;
+width:320px;
+box-shadow:0 5px 15px rgba(0,0,0,.15);
+}
+button{
+font-size:24px;
+padding:12px 24px;
+border:none;
+border-radius:12px;
+background:#8be39b;
+}
+.hidden{display:none}
+#fish,#cat{font-size:72px;margin:20px;cursor:pointer;}
